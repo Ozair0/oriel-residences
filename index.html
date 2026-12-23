@@ -6,24 +6,53 @@
 <meta name="description" content="Courtyard apartments in Copenhagen">
 <meta name="robots" content="noindex">
 <title>Oriel — Courtyard apartments in Copenhagen</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Oriel — Courtyard apartments in Copenhagen">
+<meta property="og:url" content="https://oriel-residences-two.vercel.app/">
+<meta property="og:image" content="https://oriel-residences-two.vercel.app/preview.webp">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg">
-<link rel="preload" as="image" href="assets/54.webp">
+<link rel="preload" fetchpriority="high" as="image" href="assets/54.webp">
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
+<link rel="stylesheet" href="experience.css">
+<script defer src="lenis.min.js"></script>
+<script defer src="experience.js"></script>
 </head>
 <body id="top">
 <main>
-<div class="hero">
- <div class="tower"><img src="assets/54.webp" alt="Oriel courtyard apartments at blue hour" class="cover"></div><div class="veil"></div>
+<div class="hero" data-progress="opening">
+ <div class="tower"><img src="assets/54.webp" alt="Oriel courtyard apartments at blue hour" class="cover"><img class="cover sun" src="assets/day.webp" alt=""></div><div class="veil"></div>
  <header><a href="#top" class="brand">ORIEL<small>RESIDENCES</small></a><nav><a href="#homes">Apartments</a><a href="#district">Neighborhood</a><button data-saved>Saved homes</button><button data-inquire="Private viewing">Arrange a visit</button></nav><button class="menu round" aria-label="Navigation" aria-expanded="false"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7"><path d="M2 8h20M2 16h20"/></svg></button></header>
- <div class="bottom"><h1>City lights.<br>Quiet nights.</h1>
- <div class="row"><a href="#homes" class="feature"><img src="assets/p2.webp" alt=""><span>Explore<br>the homes<small>01 — 03</small></span><i class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></i></a>
+ <div class="light-toggle" role="group" aria-label="Exterior light">
+<button data-light="day" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 10 3 3M4 20l3-3M17 7l3-3"/></svg>Day</button>
+<button data-light="night" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 14A9 9 0 0110 3a9 9 0 1011 11Z"/></svg>Evening</button>
+</div><div class="bottom"><h1><span>City lights.</span><br><span>Quiet nights.</span></h1>
+ <div class="row"><a href="#inside" class="feature"><img src="assets/p2.webp" alt=""><span>Explore<br>the homes<small>01 — 03</small></span><i class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></i></a>
  <a class="feature" href="#district"><span>6 min<small>To the waterfront</small></span><i class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></i></a></div></div>
 </div>
-<section class="section" id="homes"><div class="row"><h2>Inside Oriel</h2><small>Homes / 01 – 03</small></div><div class="grid"><button class="tile" data-item="0"><figure><img loading="lazy" src="assets/p4.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>The Garden Flat</h3><p>1 bedroom · 74 m²</p></button><button class="tile" data-item="1"><figure><img loading="lazy" src="assets/p2.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>The Corner Flat</h3><p>2 bedrooms · 112 m²</p></button><button class="tile" data-item="2"><figure><img loading="lazy" src="assets/p5.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>The Roof House</h3><p>3 bedrooms · 164 m²</p></button></div></section>
-<section class="section split" id="district"><img src="assets/54.webp" loading="lazy" alt="Oriel entrance under evening light"><div><small>Nordhavn · Copenhagen</small><h2>At the water’s edge</h2><p>Start with coffee in the courtyard. A six-minute walk brings you to the harbor promenade, where swimming platforms and cafés line the quay.</p><button data-inquire="Private viewing" class="action">Book a viewing <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></button></div></section>
+<section id="inside" data-progress="pin" aria-label="Tour the rooms">
+<div class="salon">
+<div class="spaces">
+<img src="assets/p4.webp" alt="Oak kitchen and a carved stone island" class="current" loading="lazy">
+<img src="assets/p2.webp" alt="Sunlit lounge with stone walls" loading="lazy">
+<img src="assets/p5.webp" alt="Bedroom looking over the water" loading="lazy">
+</div>
+<div class="editorial"><small>Inside the building &nbsp; / &nbsp; 01 – 03</small>
+<h2>Follow the light</h2>
+<div role="group" aria-label="Room"><button class="space" aria-pressed="true"><span>07:30</span> Kitchen</button>
+<button class="space" aria-pressed="false"><span>14:00</span> Lounge</button>
+<button class="space" aria-pressed="false"><span>18:20</span> Bedroom</button></div>
+<p class="room-text">Morning sun on pale oak. A generous island leaves room for breakfast, a newspaper and a second cup.</p>
+<button class="inspect" data-item="0">View the Garden Flat ↗</button>
+</div>
+</div>
+</section>
+<section class="section" id="homes"><div class="row"><h2>Three ways to live</h2><small>Homes / 01 – 03</small></div><div class="grid"><button class="tile" data-item="0"><figure><img loading="lazy" src="assets/p4.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>The Garden Flat</h3><p>1 bedroom · 74 m²</p></button><button class="tile" data-item="1"><figure><img loading="lazy" src="assets/p2.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>The Corner Flat</h3><p>2 bedrooms · 112 m²</p></button><button class="tile" data-item="2"><figure><img loading="lazy" src="assets/p5.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>The Roof House</h3><p>3 bedrooms · 164 m²</p></button></div></section>
+<section class="water" data-progress="view" id="district"><img src="assets/harbour.webp" loading="lazy" alt="The waterfront promenade in Copenhagen at dusk"><div data-appear><small>Nordhavn · Copenhagen</small><h2>At the water’s edge</h2><p>Start with coffee in the courtyard. A six-minute walk brings you to the harbor promenade, where swimming platforms and cafés line the quay.</p><button data-inquire="Private viewing" class="action">Book a viewing <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></button></div></section>
 
 </main>
+<div class="voyage" inert><a href="#top" aria-label="Back to top">↑</a><a href="#inside">Interiors</a><a href="#homes">Homes</a><button class="primary" data-inquire="Private viewing">Visit ↗</button></div>
 <footer><a href="#top" class="brand">Oriel</a><span>Design concept · Illustrative properties and pricing</span><button data-saved>Saved places ♡</button><a href="#top">Back to top ↑</a></footer>
 <dialog aria-label="Property information"><button class="round close" aria-label="Close dialog">✕</button><div id="content"></div></dialog>
 </body>
